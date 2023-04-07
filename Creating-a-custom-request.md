@@ -9,7 +9,7 @@ import com.kolapsag.spiget.request.SpigetRequest;
 
 public class ResourceBlameRequest implements SpigetRequest {
 
-    private static final int ESSENTIALSX_ID = 9083; 
+    private static final int ESSENTIALSX_ID = 9089; 
     
     @Override
     public String getRequestMethod() { return "/resources/" + ESSENTIALSX_ID + "/blame"; }
@@ -27,7 +27,7 @@ import com.kolapsag.spiget.request.ParameterizedSpigetRequest;
 
 public class ResourceBlameRequest extends ParameterizedSpigetRequest {
 
-    private static final int ESSENTIALSX_ID = 9083;
+    private static final int ESSENTIALSX_ID = 9089;
 
     @Override
     public String getRequestMethod() { return "/resources/" + ESSENTIALSX_ID + "/blame" + parameterHandler.buildParameters(); }
